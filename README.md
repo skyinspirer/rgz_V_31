@@ -48,3 +48,4 @@ docker compose down
 ## GitHub Actions
 
 Добавьте секрет POSTGRES_PASSWORD. Обязательные проверки для main — lint, test, build. Для сравнения в отдельной временной ветке удалите обе строки `cache: pip`, добавьте `needs: lint` в test и `needs: test` в build. Не сливайте эту ветку. Сравните три прогона каждого варианта на pull request после создания кэша в main.
+Проверка защиты основной ветки
