@@ -55,7 +55,7 @@ def act(client, order, action, role="client", **fields):
 # VI.1. Проверяем ответ приложения при доступной базе.
 def test_health(client):
     response = client.get("/health")
-    assert response.status_code == 500
+    assert response.status_code == 200
     assert response.json() == {"status": "ok", "db": "ok"}
 
 
